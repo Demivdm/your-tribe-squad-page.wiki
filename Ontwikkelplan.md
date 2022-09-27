@@ -64,32 +64,32 @@ Ik heb de stappen van de wiki uitgeschreven. Deze zijn LINK terug te vinden.
 
 ## Probleemoplossend vermogen
 ### Criteria 1
-**Je werkt in teams, laat je hierbij begeleiden en geeft feedback aan teamleden.**
+**Je analyseert een vraag en volgt de aangeboden oplossingsrichting.**
 
 Dit gedragscriterum houdt in dat
 
 ### Criteria 2
-**Je draagt verantwoording voor je eigen resultaten en verwerkt ontvangen feedback.**
+**Je gebruikt de aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor de opdrachtgever te realiseren.**
 
 Dit gedragscriterum houdt in dat
 
 ### Criteria 3
-**Je luistert naar wat een ander zegt en neemt dit serieus.**
+**Je schetst om gedachten en processen te verkennen**
 
 Dit gedragscriterum houdt in dat
 
 ## Lerend vermogen
 ### Criteria 1
-**Je werkt in teams, laat je hierbij begeleiden en geeft feedback aan teamleden.**
+**Je benoemt behandelede internationale ontwikkelingen in het vakgebied**
 
 Dit gedragscriterum houdt in dat
 
 ### Criteria 2
-**Je draagt verantwoording voor je eigen resultaten en verwerkt ontvangen feedback.**
+**Je maakt aangeboden materie eigen en gebruikt dit bij de leertaken**
 
 Dit gedragscriterum houdt in dat
 
 ### Criteria 3
-**Je luistert naar wat een ander zegt en neemt dit serieus.**
+**Je toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze benoemen**
 
 Dit gedragscriterum houdt in dat
