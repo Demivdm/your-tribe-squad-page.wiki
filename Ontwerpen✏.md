@@ -1,4 +1,4 @@
-# Ontwerpen
+# Ontwerpen✏
 
 Ik heb tijdens de ontwerp fase een aantal grove schetsen gemaakt. Uiteindelijk ben ik uitgekomen op de schets met de puzzelstukjes. Deze heb ik uitgewerkt en er vervolgens een breakdown schets van gemaakt. Ik wist nog niet hoe ik alle elementen in dit design moest maken. De elementen waarvan ik wel wist wat het moest zijn heb ik erbij gezet.
 
