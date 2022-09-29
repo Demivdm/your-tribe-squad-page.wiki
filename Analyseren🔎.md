@@ -1,4 +1,4 @@
-# Analyse
+# Analyse🔎
 
 Tijdens de analysefase ben ik begonnen met het doorlezen van de leertaak en de bijbehorende criteria. Vervolgens heb ik mijn persoonlijke doelen en verwachtingen opgeschreven voor het team canvas. Daarna heb ik tien voorbeelden van overzichtspagina's opgezocht.
 
